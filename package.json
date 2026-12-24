@@ -33,16 +33,16 @@
   "devDependencies": {
     "@eslint/compat": "2.1.1",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.2",
-    "@types/node": "24.19.4",
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
     "esbuild": "0.28.2",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-plugin-svelte": "3.24.1",
     "gl": "8.1.6",
-    "globals": "17.15.0",
-    "svelte-check": "4.7.9",
+    "globals": "17.15.1",
+    "svelte-check": "4.8.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.77.0"
   },
   "dependencies": {
     "fflate": "^0.8.2",
