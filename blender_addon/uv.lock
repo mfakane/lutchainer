@@ -15,9 +15,9 @@ requires-dist = [{ name = "fake-bpy-module", specifier = ">=20260407" }]
 
 [[package]]
 name = "fake-bpy-module"
-version = "20261218"
+version = "20261231"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c3/37/34509869e1a1e481ff5b400046e5c393a1fb8eb5826de13bb3b5acb355cb/fake_bpy_module-20261218.tar.gz", hash = "sha256:ede4abfb618494ab56e3326943ada76d71c2b8fd5819da5200559d6bc65eb94e", size = 982815, upload-time = "2026-12-18T11:47:36.594Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3c/df/70b7491e077d21290f98d6f0170362346b43649229773f8c48c98e8fe3aa/fake_bpy_module-20261231.tar.gz", hash = "sha256:224dd1fb7259f40927b5aaeffee065f29bb9033a297533b6ac1b2f10823ae13d", size = 983741, upload-time = "2026-12-31T13:40:45.164Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/87/913c518a554bdc3d3df41677231a2e6698cdca11a69383a720ede9236e9d/fake_bpy_module-20261218-py3-none-any.whl", hash = "sha256:438b41afedf0cd77f465be6004af98d18c0708a014970b2b8847943033e7cebf", size = 1132109, upload-time = "2026-12-18T11:47:34.807Z" },
+    { url = "https://files.pythonhosted.org/packages/29/d1/f6dbd1af8ac7eb666df91ed0056b3c18bbae2a668c10dd1d3c6ae3b0622a/fake_bpy_module-20261231-py3-none-any.whl", hash = "sha256:e1f1bc05bb2386d339a507a3d1cfd05de48b3f5ea8d0ebe98bfb201bf88b0ff3", size = 1133150, upload-time = "2026-12-31T13:40:43.633Z" },
 ]
